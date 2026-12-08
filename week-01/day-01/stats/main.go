@@ -76,7 +76,7 @@ func main() {
 
 	fmt.Scan(&http_response)
 
-	res_first_digit := http_response % 100
+	res_first_digit := http_response / 100
 
 	switch res_first_digit {
 	case 1:
